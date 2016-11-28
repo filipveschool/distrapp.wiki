@@ -8,3 +8,4 @@
 * [creating jsf ejb jpa application with wildfly using eclipse](http://www.thejavageek.com/2015/01/09/creating-jsf-ejb-jpa-application-using-eclipse-wildfly/)
 * [JPA and EJB - When do I need to use transaction?](http://stackoverflow.com/questions/36664976/jpa-and-ejb-when-do-i-need-to-use-transaction)
 [How to Create a Java EE 6 Application with JSF 2, EJB 3.1, JPA, and NetBeans IDE 6.8](https://dzone.com/articles/develop-java-ee-6-app-jsf2)
+* [HOW TO CREATE A EJB 3.X PROJECT USING MAVEN IN ECLIPSE – PART 1](http://theopentutorials.com/examples/java-ee/ejb3/how-to-create-a-ejb-3-x-project-using-maven-in-eclipse-part-1/#Configuring_Maven_pomxml_for_EJB3)
